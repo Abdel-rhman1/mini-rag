@@ -1,0 +1,5 @@
+fastapi==0.128.0              # Web framework for building APIs
+uvicorn==0.40.0               # ASGI server for running FastAPI applications
+python-multipart==0.0.22      # For handling multipart/form-data (file uploads)
+python-dotenv==1.2.1
+pydantic-settings==2.12.0
